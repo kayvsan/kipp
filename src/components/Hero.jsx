@@ -9,7 +9,7 @@ export default function Hero() {
 
   const slides = [
     {
-      title: "Mendorong Demokrasi, Kebijakan & Pemilu Berkualitas",
+      title: "Dimanapun, Kapanpun dan Bagaimanapun Kami Tetap Memantau",
       subtitle: "Kami berkomitmen untuk memperkuat demokrasi, mendorong kebijakan publik yang adil, serta mewujudkan pemilu yang bebas, jujur, dan berintegritas.",
       image: bg1,
       btn1Text: "Tentang Kami",
